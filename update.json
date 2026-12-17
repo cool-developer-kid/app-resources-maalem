@@ -1,5 +1,10 @@
 {
-  "version": 15,
-  "url": "https://raw.githubusercontent.com/cool-developer-kid/app-resources-maalem/refs/heads/main/bundles/15/bundle.zip",
-  "silent": false
+  "version": 16,
+  "url": "https://raw.githubusercontent.com/cool-developer-kid/app-resources-maalem/refs/heads/main/bundles/16/bundle.zip",
+  "silent": true,
+  "urls": {
+    "ios": "https://raw.githubusercontent.com/cool-developer-kid/app-resources-maalem/refs/heads/main/bundles/16/bundle-ios.zip",
+    "android": "https://raw.githubusercontent.com/cool-developer-kid/app-resources-maalem/refs/heads/main/bundles/16/bundle-android.zip"
+  },
+  "minAppVersion": "1.0"
 }
